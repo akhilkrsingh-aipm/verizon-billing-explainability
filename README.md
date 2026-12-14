@@ -45,5 +45,5 @@ Customers could get a grounded, plain-language explanation of a bill change inst
 
 The same discipline, retrieve, ground, check against rules, is at the core of [**Debit Detective**](https://akhilkrsingh-aipm.pages.dev), applied to consumer charges and refunds.
 
-[LinkedIn](https://linkedin.com/in/akhil-singh-product-leader) · [Portfolio](https://akhilkrsingh-aipm.pages.dev) · [GitHub](https://github.com/akhilkrsingh-aipm)
+[LinkedIn](https://linkedin.com/in/akhil-singh-product-leader) · [Portfolio](https://portfolio.akhilkrsingh.workers.dev/) · [GitHub](https://github.com/akhilkrsingh-aipm)
 
